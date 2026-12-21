@@ -88,8 +88,8 @@ plugins:
     enabled: true
     options:
       bibliographyFile: ./bibliography.bib
-      csl: ./csl/ieee.csl
-      linkCitations: false
+      csl: ./csl/apa.csl
+      linkCitations: true
     order: 85
   - source: "@quartz-community/ox-hugo"
     enabled: false
