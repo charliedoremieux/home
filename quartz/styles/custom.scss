@@ -38,3 +38,27 @@ article img[alt~="left"] {
   float: left;
   margin-right: 1.5rem;
 }
+
+// Footer on one line: email on the left, "Created with Quartz" on the right
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+
+  p {
+    margin: 0;
+  }
+  ul {
+    order: -1; // email first (left)
+    margin: 0;
+  }
+  // email is plain text: not clickable, no link colour
+  ul li a {
+    pointer-events: none;
+    cursor: text;
+    color: inherit;
+    text-decoration: none;
+  }
+}
