@@ -1,3 +1,11 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+// Page title: large but regular weight, like Obsidian's inline title
+// (the Logseqish theme sets --inline-title-weight/-size, which Quartz ignores).
+h1.article-title.inline-title {
+  font-weight: var(--inline-title-weight, 400);
+  font-size: var(--inline-title-size, 2.1em);
+  margin-bottom: 0.6em;
+}
