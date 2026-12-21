@@ -1,7 +1,11 @@
 ---
 publish: true
+password: test123!
+created: 2026-12-21T22:37:03.973Z
+modified: 2026-12-21T22:43:30.939Z
 ---
-This is a test document to see if bibliography works.
+
+This is a test document to see if bibliography works!
 
 ## Citation styles
 
