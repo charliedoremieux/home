@@ -2,7 +2,7 @@
 publish: true
 title: Charlie's Page
 created: 2026-12-21T16:27:59.640Z
-modified: 2026-12-21T21:49:15.243Z
+modified: 2026-12-21T21:51:54.967Z
 ---
 
 
@@ -13,9 +13,7 @@ This is a less formal version of my [academic page](https://charliedoremieux.git
 
 I'm a second-year Ph.D. Student in Philosophy at Rutgers, New Brunswick. My research interests are presently in [[Philosophy of Language]], the [[Philosophy of AI]], and [[Metaphysics]]. Hopefully I'll get to put up some of my rough thoughts here while I'm drafting some papers, so stay tuned!
 
-
-test
-
+testing again
 
 # Here's my current project for this page:
 1. I want to be able to create [encrypted pages](https://quartz-community.github.io/marketplace/plugins/quartz-community/encrypted-pages) that are password protected:
