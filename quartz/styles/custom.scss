@@ -9,3 +9,32 @@ h1.article-title.inline-title {
   font-size: var(--inline-title-size, 2.1em);
   margin-bottom: 0.6em;
 }
+
+// Footer contact: "Email: " label, address in code style
+footer ul li::before {
+  content: "Email: ";
+}
+footer ul li a {
+  font-family: var(--codeFont);
+  font-size: 0.9em;
+  background: var(--lightgray);
+  border-radius: 5px;
+  padding: 0.1rem 0.4rem;
+}
+
+// Images: ![[photo.jpg|right|300]] floats right, |left| floats left (300 = width in px)
+article img[alt~="right"],
+article img[alt~="left"] {
+  max-width: 45%;
+  height: auto;
+  margin-top: 0.25rem;
+  margin-bottom: 1rem;
+}
+article img[alt~="right"] {
+  float: right;
+  margin-left: 1.5rem;
+}
+article img[alt~="left"] {
+  float: left;
+  margin-right: 1.5rem;
+}
