@@ -2,7 +2,7 @@
 publish: true
 title: verschlimmbessern blog.
 created: 2026-12-21T22:27:53.587Z
-modified: 2026-12-22T16:36:42.387Z
+modified: 2026-12-22T16:37:52.224Z
 ---
 
 # Welcome!
@@ -35,7 +35,7 @@ I am a second-year Ph.D. Student in Philosophy at ==Rutgers, New Brunswick.== Be
 
 Outside of philosophy, I love talking and thinking about movies, being with my cat Solomon, and public outreach (I'm presently on hiatus from my local 'food not bombs' chapter).
 
-[^1]: an olive branch for friends and critics of automatic indexicals: my academic page was private as of my writing this, but perhaps also as of your reading this. rejoice.
+[^1]: an incitement to violence for friends and critics of automatic indexicals: my academic page was private as of my writing this, but perhaps also as of your reading this. which now is now? discuss.
 
 [^2]: you aren't missing out on much. I think this one is more authentically me anyways.
 
