@@ -2,18 +2,28 @@
 publish: true
 title: verschlimmbessern blog.
 created: 2026-12-21T22:27:53.587Z
-modified: 2026-12-22T15:53:17.074Z
+modified: 2026-12-22T16:17:54.693Z
 ---
 
 Hello, I'm Charlie (/ˈtʃɑːr.li/).
 
 This is an informal fork of my academic site, which may (as of right *now*[^1]) be unlisted/private.[^2] I'm planning to host some of my notes, teaching materials, and blog posts here, so welcome!
 
+I decided to title my blog $\textsf{verschlimmbessern}$ to further my professor [Michael Glanzberg](https://philosophy.rutgers.edu/people/regular-faculty/regular-faculty-profile/182-regular-faculty-full-time/1172-blank-faculty-profile-3)'s project of enriching the English lexicon with some expression capturing its meaning.
+
+> [!info] Etymology + Definition
+> Blend of *verschlimmern* (“to make worse”) +‎ *verbessern* (“to improve").
+> 
+> 1. to make something worse in an honest but failed attempt to improve it.
+> 2. to edit a text and thereby unintentionally distort it.
+> 
+> From [*wikitionary*](https://en.wiktionary.org/wiki/verschlimmbessern)
+
 # About Me
 
 I am a second-year Ph.D. Student in Philosophy at ==Rutgers, New Brunswick.== Before studying philosophy I had many dead-end jobs. Some of them were really fun, most of them were not. Today, I am lucky enough to get to read and think about some cool problems in [[philosophy of language]], [[philosophy of AI]], and [[metaphysics]].
 
-> [!info]
+> [!info] Navigation Info
 > You can check out those pages for some open threads I'm interested in, notes I've collected from selected readings. If you want a more "slice of life" take, you can check out recent posts on my blog.
 
 Outside of philosophy, I love talking and thinking about movies, being with my cat Solomon, and public outreach (I'm presently on hiatus from my local 'food not bombs' chapter) and disability.
@@ -21,3 +31,4 @@ Outside of philosophy, I love talking and thinking about movies, being with my c
 [^1]: a trap for friends and critics of 'now' as a pure indexicals: my site's repo was private as of my most recent edit, but how about *now*?
 
 [^2]: i think this one is more authentically me anyways.
+
