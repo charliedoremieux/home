@@ -2,7 +2,7 @@
 publish: true
 title: verschlimmbessern blog.
 created: 2026-12-21T22:27:53.587Z
-modified: 2026-12-22T16:35:53.855Z
+modified: 2026-12-22T16:36:42.387Z
 ---
 
 # Welcome!
@@ -37,5 +37,5 @@ Outside of philosophy, I love talking and thinking about movies, being with my c
 
 [^1]: an olive branch for friends and critics of automatic indexicals: my academic page was private as of my writing this, but perhaps also as of your reading this. rejoice.
 
-[^2]: i think this one is more authentically me anyways.
+[^2]: you aren't missing out on much. I think this one is more authentically me anyways.
 
