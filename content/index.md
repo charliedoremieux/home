@@ -2,7 +2,7 @@
 publish: true
 title: verschlimmbessern blog.
 created: 2026-12-21T22:27:53.587Z
-modified: 2026-12-22T16:17:54.693Z
+modified: 2026-12-22T16:19:38.788Z
 ---
 
 Hello, I'm Charlie (/ˈtʃɑːr.li/).
@@ -18,6 +18,8 @@ I decided to title my blog $\textsf{verschlimmbessern}$ to further my professor 
 > 2. to edit a text and thereby unintentionally distort it.
 > 
 > From [*wikitionary*](https://en.wiktionary.org/wiki/verschlimmbessern)
+
+I think it's a great word. If any neologists or marketing experts want to sink their teeth into this one, you'd have at least two fans.
 
 # About Me
 
