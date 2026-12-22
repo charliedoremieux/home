@@ -2,7 +2,7 @@
 publish: true
 title: verschlimmbessern blog.
 created: 2026-12-21T22:27:53.587Z
-modified: 2026-12-22T18:45:13.129Z
+modified: 2026-12-22T18:48:53.636Z
 ---
 
 # Welcome!
@@ -44,7 +44,9 @@ I began exploring my own website in response to two things:
 2. Difficult feelings I had (and continue to have) with Substack's [moderation policy](https://www.theatlantic.com/ideas/archive/2023/11/substack-extremism-nazi-white-supremacy-newsletters/676156/).
 3. Insecurity and anxiety about my writing.
 
-As it stands, I haven't made much progress unlinking myself from the internet monoculture or determining what to do *qua* Substack. The nice thing is that even by typing this text out that will be read by nobody, I already feel like I'm making progress on my third goal.
+As it stands, I haven't made much progress unlinking myself from the internet monoculture or determining what to do *qua* Substack.
+
+The nice thing is that even by typing this text out that will be read by nobody, I already feel like I'm making progress on my third goal. As I continue working through my feelings, I hope to share some of my experiences with and progress overcoming writing/academic anxiety. We'll see how that goes.
 
 
 [^1]: an incitement to violence for friends and critics of automatic indexicals: my academic page was private as of my writing this, but perhaps also as of your reading this. which now is now? discuss.
