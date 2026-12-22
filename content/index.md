@@ -2,12 +2,12 @@
 publish: true
 title: Charlie's Blog
 created: 2026-12-21T22:27:53.587Z
-modified: 2026-12-22T14:10:43.523Z
+modified: 2026-12-22T14:14:18.504Z
 ---
 
-Hello, I'm Charlie $(\textipa{/ "tSA:r.li /})$.
+Hello, I'm Charlie (/ˈtʃɑːr.li/).
 
-This is a less formal fork of my academic site, which may (as of right *now*[^1]) be unlisted/private.[^2] I'm planning to host some of my notes, teaching materials, and blog here, so welcome!
+This is an informal fork of my academic site, which may (as of right *now*[^1]) be unlisted/private.[^2] I'm planning to host some of my notes, teaching materials, and blog posts here, so welcome!
 
 # About Me
 
