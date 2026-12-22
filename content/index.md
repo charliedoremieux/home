@@ -2,7 +2,7 @@
 publish: true
 title: verschlimmbessern blog.
 created: 2026-12-21T22:27:53.587Z
-modified: 2026-12-22T16:37:52.224Z
+modified: 2026-12-22T16:41:21.064Z
 ---
 
 # Welcome!
@@ -15,7 +15,7 @@ I decided to title my blog $\textsf{verschlimmbessern}$ to further my professor 
 
 > [!info] Etymology + Definition
 > Blend of *verschlimmern* (“to make worse”) +‎ *verbessern* (“to improve").
-> > [!note] Verb
+> 
 > > 1. to make something worse in an honest but failed attempt to improve it.
 > > 2. to edit a text and thereby unintentionally distort it.
 > 
