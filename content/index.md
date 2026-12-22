@@ -2,11 +2,11 @@
 publish: true
 title: Charlie's Blog
 created: 2026-12-21T22:27:53.587Z
-modified: 2026-12-22T13:49:36.963Z
+modified: 2026-12-22T13:56:29.692Z
 ---
 
 
-This is a less formal fork of my academic site, which may (presently) be unlisted/private.[^1] I'm planning to host some of my notes, teaching materials, and blog here, so welcome!
+This is a less formal fork of my academic site, which may (as of right *now*[^1]) be unlisted/private.[^2] I'm planning to host some of my notes, teaching materials, and blog here, so welcome!
 
 # About Me
 
@@ -17,4 +17,6 @@ I am a second-year Ph.D. Student in Philosophy at Rutgers, New Brunswick. Before
 
 Outside of philosophy, I love talking and thinking about movies, being with my cat Solomon, and public outreach (I'm presently on hiatus from my local 'food not bombs' chapter).
 
-[^1]: i think this one is more authentically *me* anyways, whatever that means.
+[^1]: a trap for friends and critics of 'now' as a pure indexicals: my site's repo was private as of my most recent edit, but how about *now*?
+
+[^2]: i think this one is more authentically *me* anyways, whatever that means.
