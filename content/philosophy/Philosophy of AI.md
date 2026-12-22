@@ -1,12 +1,14 @@
 ---
 publish: true
 created: 2026-12-21T18:01:37.972Z
-modified: 2026-12-21T21:14:47.637Z
+modified: 2026-12-22T13:02:49.593Z
 ---
 
 
-I'm especially interested in the interface between LLMs and philosophy of language. I'll list some of the topics I'm thinking about here:
+I'm especially interested in the interface between LLMs and philosophy of language. If you want a preview of what I'm looking at here's a selected list
 
 
-> [!NOTE] Test
-> here is a continuation of the test
+> [!NOTE] Suggested Readings
+> @grindrodTransformersContextualismPolysemy2024
+> @grindrodDistributionalSemanticsHolism2024
+
