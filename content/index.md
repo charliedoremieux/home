@@ -2,7 +2,7 @@
 publish: true
 title: Charlie's Brain
 created: 2026-12-21T22:27:53.587Z
-modified: 2026-12-22T13:22:21.336Z
+modified: 2026-12-22T13:22:28.504Z
 ---
 
 
@@ -14,6 +14,6 @@ I am a second-year Ph.D. Student in Philosophy at Rutgers, New Brunswick. Before
 
 You can check out those pages for some open threads I'm interested in, notes I've collected from selected readings. If you want a more "slice of life" take, you can check out recent posts on my blog.
 
-Outside of philosophy, I love talking and thinking about movies, being with my cat Solomon, and public outreach (I'm presently on haitus from my local 'food not bombs' chapter). 
+Outside of philosophy, I love talking and thinking about movies, being with my cat Solomon, and public outreach (I'm presently on hiatus from my local 'food not bombs' chapter). 
 
 [^1]: i think this one is more authentically *me* anyways, whatever that means.
