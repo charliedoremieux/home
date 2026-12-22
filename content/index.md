@@ -2,7 +2,7 @@
 publish: true
 title: verschlimmbessern blog.
 created: 2026-12-21T22:27:53.587Z
-modified: 2026-12-22T16:20:24.965Z
+modified: 2026-12-22T16:24:47.997Z
 ---
 
 Hello, I'm Charlie (/ˈtʃɑːr.li/).
@@ -13,9 +13,9 @@ I decided to title my blog $\textsf{verschlimmbessern}$ to further my professor 
 
 > [!info] Etymology + Definition
 > Blend of *verschlimmern* (“to make worse”) +‎ *verbessern* (“to improve").
-> 
-> 1. to make something worse in an honest but failed attempt to improve it.
-> 2. to edit a text and thereby unintentionally distort it.
+> > [!note] Verb
+> > 1. to make something worse in an honest but failed attempt to improve it.
+> > 2. to edit a text and thereby unintentionally distort it.
 > 
 > From [*wikitionary*](https://en.wiktionary.org/wiki/verschlimmbessern)
 
@@ -26,7 +26,10 @@ I think it's a great word. If any neologists or marketing experts want to sink t
 I am a second-year Ph.D. Student in Philosophy at ==Rutgers, New Brunswick.== Before studying philosophy I had many dead-end jobs. Some of them were really fun, most of them were not. Today, I am lucky enough to get to read and think about some cool problems in [[philosophy of language]], [[philosophy of AI]], and [[metaphysics]].
 
 > [!info] Navigation Info
-> You can check out those pages for some open threads I'm interested in, notes I've collected from selected readings. If you want a more "slice of life" take, you can check out recent posts on my blog.
+> You can check out those pages for some open threads I'm interested in, notes I've collected from selected readings. You can perform a sitewide search from any page by typing `Ctrl + K` on your keyboard.
+> 
+> If you're looking for something less serious, check out my links and fun facts!.
+
 
 Outside of philosophy, I love talking and thinking about movies, being with my cat Solomon, and public outreach (I'm presently on hiatus from my local 'food not bombs' chapter).
 
