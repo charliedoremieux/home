@@ -2,7 +2,7 @@
 publish: true
 title: verschlimmbessern blog.
 created: 2026-12-21T22:27:53.587Z
-modified: 2026-12-22T19:02:01.651Z
+modified: 2026-12-22T19:02:13.839Z
 ---
 
 # Welcome!
@@ -45,7 +45,6 @@ I began exploring my own website in response to two things:
 As it stands, I haven't made much progress unlinking myself from the internet monoculture or determining what to do *qua* Substack.
 
 The nice thing is that even by typing this text out that will be read by nobody, I already feel like I'm making progress on my third goal. As I continue working through my feelings, I hope to share some of my experiences with and progress overcoming writing/academic anxiety. We'll see how that goes.
-This website is made with [Quartz](https://quartz.jzhao.xyz/) using Alex Kautz's Logseq-ish [theme](https://github.com/AlexKautz/obsidian-logseqish-theme). You can follow that link to find out how to edit your own website directly from [Obsidian](https://obsidian.md/), a note-taking app.
 
 > [!important]
 > This website is made with [Quartz](https://quartz.jzhao.xyz/) using Alex Kautz's Logseq-ish [theme](https://github.com/AlexKautz/obsidian-logseqish-theme). You can follow that link to find out how to edit your own website directly from [Obsidian](https://obsidian.md/), a note-taking app.
