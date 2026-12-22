@@ -2,8 +2,10 @@
 publish: true
 title: verschlimmbessern blog.
 created: 2026-12-21T22:27:53.587Z
-modified: 2026-12-22T16:35:25.712Z
+modified: 2026-12-22T16:35:53.855Z
 ---
+
+# Welcome!
 
 Hello, I'm Charlie (/ˈtʃɑːr.li/).
 
