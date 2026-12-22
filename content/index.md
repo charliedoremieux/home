@@ -2,7 +2,7 @@
 publish: true
 title: verschlimmbessern blog.
 created: 2026-12-21T22:27:53.587Z
-modified: 2026-12-22T16:42:07.946Z
+modified: 2026-12-22T18:45:13.129Z
 ---
 
 # Welcome!
@@ -23,7 +23,7 @@ I decided to title my blog $\textsf{verschlimmbessern}$ to further my professor 
 
 I think it's a great word, though maybe hard to pronounce for most of us. If any neologists or marketing experts are looking to improve society somewhat, this should be a top priority.
 
-# About Me
+## About Me
 
 I am a second-year Ph.D. Student in Philosophy at ==Rutgers, New Brunswick.== Before studying philosophy I had many dead-end jobs. Some of them were really fun, most of them were not. Today, I am lucky enough to be paid to read and think about some cool problems in [[philosophy of language]], [[philosophy of AI]], and [[metaphysics]].
 
@@ -33,6 +33,19 @@ I am a second-year Ph.D. Student in Philosophy at ==Rutgers, New Brunswick.== Be
 > If you're looking for something less serious, check out my links and fun facts!
 
 Outside of philosophy, I love talking and thinking about movies, being with my cat Solomon, and public outreach (I'm presently on hiatus from my local 'food not bombs' chapter).
+
+## About this site
+
+This website is made with [Quartz](https://quartz.jzhao.xyz/). You can follow that link to find out how to edit your own website directly from [Obsidian](https://obsidian.md/), a note-taking app.
+
+I began exploring my own website in response to two things:
+
+1. My missing an era of flash websites and blogs I got to visit as a kid, before everything became reddit and facebook.
+2. Difficult feelings I had (and continue to have) with Substack's [moderation policy](https://www.theatlantic.com/ideas/archive/2023/11/substack-extremism-nazi-white-supremacy-newsletters/676156/).
+3. Insecurity and anxiety about my writing.
+
+As it stands, I haven't made much progress unlinking myself from the internet monoculture or determining what to do *qua* Substack. The nice thing is that even by typing this text out that will be read by nobody, I already feel like I'm making progress on my third goal.
+
 
 [^1]: an incitement to violence for friends and critics of automatic indexicals: my academic page was private as of my writing this, but perhaps also as of your reading this. which now is now? discuss.
 
