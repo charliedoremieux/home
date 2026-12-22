@@ -2,12 +2,12 @@
 publish: true
 title: verschlimmbessern blog.
 created: 2026-12-21T22:27:53.587Z
-modified: 2026-12-22T16:24:47.997Z
+modified: 2026-12-22T16:33:17.008Z
 ---
 
 Hello, I'm Charlie (/ˈtʃɑːr.li/).
 
-This is an informal fork of my academic site, which may (as of right *now*[^1]) be unlisted/private.[^2] I'm planning to host some of my notes, teaching materials, and blog posts here, so welcome!
+This is an informal fork of my academic site, which may as of right *now*[^1] be unlisted or private.[^2] I'm planning to host some of my notes, teaching materials, and blog posts here, so welcome!
 
 I decided to title my blog $\textsf{verschlimmbessern}$ to further my professor [Michael Glanzberg](https://philosophy.rutgers.edu/people/regular-faculty/regular-faculty-profile/182-regular-faculty-full-time/1172-blank-faculty-profile-3)'s project of enriching the English lexicon with some expression capturing its meaning.
 
@@ -19,7 +19,7 @@ I decided to title my blog $\textsf{verschlimmbessern}$ to further my professor 
 > 
 > From [*wikitionary*](https://en.wiktionary.org/wiki/verschlimmbessern)
 
-I think it's a great word. If any neologists or marketing experts want to sink their teeth into this one, you'd have at least two fans.
+I think it's a great word, though maybe hard to pronounce for most of us. If any neologists or marketing experts are looking to improve society somewhat, this should be a top priority.
 
 # About Me
 
@@ -33,7 +33,7 @@ I am a second-year Ph.D. Student in Philosophy at ==Rutgers, New Brunswick.== Be
 
 Outside of philosophy, I love talking and thinking about movies, being with my cat Solomon, and public outreach (I'm presently on hiatus from my local 'food not bombs' chapter).
 
-[^1]: a trap for friends and critics of 'now' as a pure indexicals: my site's repo was private as of my most recent edit, but how about *now*?
+[^1]: an olive branch for friends and critics of automatic indexicals: my academic page was private as of my writing this, but perhaps also as of your reading this. rejoice.
 
 [^2]: i think this one is more authentically me anyways.
 
