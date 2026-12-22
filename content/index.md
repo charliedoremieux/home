@@ -1,8 +1,8 @@
 ---
 publish: true
-title: Charlie Doremieux's Page
+title: Charlie's Brain
 created: 2026-12-21T22:27:53.587Z
-modified: 2026-12-21T22:27:54.393Z
+modified: 2026-12-22T12:59:41.349Z
 ---
 
 
