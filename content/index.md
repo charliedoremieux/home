@@ -2,16 +2,18 @@
 publish: true
 title: Charlie's Brain
 created: 2026-12-21T22:27:53.587Z
-modified: 2026-12-22T12:59:41.349Z
+modified: 2026-12-22T13:22:21.336Z
 ---
 
 
-This is a less formal attempt at an academic page. I'm planning to host some of my notes, teaching materials, and other fun stuff here, so welcome!
-
+This is a less formal fork of my academic site, which may (presently) be unlisted/private.[^1] I'm planning to host some of my notes, teaching materials, and blog here, so welcome!
 
 # About Me
 
-I'm a second-year Ph.D. Student in Philosophy at Rutgers, New Brunswick. My research interests are presently in [[Philosophy of Language]], the [[Philosophy of AI]], and [[Metaphysics]]. Hopefully I'll get to put up some of my rough thoughts here while I'm drafting some papers, so stay tuned!
+I am a second-year Ph.D. Student in Philosophy at Rutgers, New Brunswick. Before studying philosophy I had many dead-end jobs. Some of them were really fun, most of them were not. Today, I am lucky enough to get to read and think about some cool problems in [[philosophy of language]], [[philosophy of AI]], and [[metaphysics]].
 
+You can check out those pages for some open threads I'm interested in, notes I've collected from selected readings. If you want a more "slice of life" take, you can check out recent posts on my blog.
 
-[^1]: My academic page may currently be private, sorry! I think this one is more "me" anyways (whatever that means).
+Outside of philosophy, I love talking and thinking about movies, being with my cat Solomon, and public outreach (I'm presently on haitus from my local 'food not bombs' chapter). 
+
+[^1]: i think this one is more authentically *me* anyways, whatever that means.
