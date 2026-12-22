@@ -2,7 +2,7 @@
 publish: true
 title: verschlimmbessern blog.
 created: 2026-12-21T22:27:53.587Z
-modified: 2026-12-22T16:19:38.788Z
+modified: 2026-12-22T16:20:24.965Z
 ---
 
 Hello, I'm Charlie (/ˈtʃɑːr.li/).
@@ -28,7 +28,7 @@ I am a second-year Ph.D. Student in Philosophy at ==Rutgers, New Brunswick.== Be
 > [!info] Navigation Info
 > You can check out those pages for some open threads I'm interested in, notes I've collected from selected readings. If you want a more "slice of life" take, you can check out recent posts on my blog.
 
-Outside of philosophy, I love talking and thinking about movies, being with my cat Solomon, and public outreach (I'm presently on hiatus from my local 'food not bombs' chapter) and disability.
+Outside of philosophy, I love talking and thinking about movies, being with my cat Solomon, and public outreach (I'm presently on hiatus from my local 'food not bombs' chapter).
 
 [^1]: a trap for friends and critics of 'now' as a pure indexicals: my site's repo was private as of my most recent edit, but how about *now*?
 
