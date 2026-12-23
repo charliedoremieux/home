@@ -2,7 +2,7 @@
 publish: true
 description: pictures of and news about my cat
 created: 2026-12-23T10:10:23.661Z
-modified: 2026-12-23T23:19:07.072Z
+modified: 2026-12-23T23:26:43.636Z
 tags:
   - solomon
   - misc
@@ -21,7 +21,7 @@ i want to share a few photos and news about my cat ==solomon==. he's been a clos
 
 ## 23 dec, 2026
 
-- ==🔴breaking news:$== it is with great sadness that i report that my dear friend ==oliver wolf== (pictured below) was **allegedly** scratched by Solomon today.
+- ==🔴breaking news:== it is with great sadness that i report that my dear friend ==oliver wolf== (pictured below) was **allegedly** scratched by Solomon today.
 
 <figure style="text-align: center;">
 <img src="charlie-with-oliver.jpeg" alt="oliver and i" style="width: 400px; max-width: 100%;">
@@ -34,3 +34,6 @@ i want to share a few photos and news about my cat ==solomon==. he's been a clos
 <img src="solo-after-attack.jpg" alt="innocent until proven guilty" style="width: 400px; max-width: 100%;">
 <figcaption>if you see this man, mind your business</figcaption>
 </figure>
+
+## image dump
+
