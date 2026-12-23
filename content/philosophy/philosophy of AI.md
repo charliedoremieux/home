@@ -3,6 +3,7 @@ publish: true
 description: testing subtitles
 created: 2026-12-21T18:01:37.972Z
 modified: 2026-12-23T11:14:38.509Z
+published: 2026-12-23T11:14:38.509Z
 tags:
   - llm
   - language
