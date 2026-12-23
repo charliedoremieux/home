@@ -2,7 +2,7 @@
 publish: true
 description: pictures of and news about my cat
 created: 2026-12-23T10:10:23.661Z
-modified: 2026-12-23T23:14:52.167Z
+modified: 2026-12-23T23:19:07.072Z
 tags:
   - solomon
   - misc
@@ -12,7 +12,7 @@ tags:
 
 # felidae central
 
-I want to share a few photos and news about my cat ==Solomon.== He's been a close friend to me for more than 3 years.
+i want to share a few photos and news about my cat ==solomon==. he's been a close friend to me for more than 3 years.
 
 <figure style="text-align: center;">
 <img src="solomon.jpeg" alt="solomon" style="width: 400px; max-width: 100%;">
@@ -21,14 +21,14 @@ I want to share a few photos and news about my cat ==Solomon.== He's been a clos
 
 ## 23 dec, 2026
 
-- ==🔴Breaking News:== It is with great sadness that I report that my dear friend ==Oliver Wolf== (pictured below) was **allegedly** scratched by Solomon today.
+- ==🔴breaking news:$== it is with great sadness that i report that my dear friend ==oliver wolf== (pictured below) was **allegedly** scratched by Solomon today.
 
 <figure style="text-align: center;">
 <img src="charlie-with-oliver.jpeg" alt="oliver and i" style="width: 400px; max-width: 100%;">
 <figcaption>oliver mere weeks before brutal mauling</figcaption>
 </figure>
 
-- my understanding is that he is in stable condition, but I fear I may have cost them their trousers. below is a candid photograph of the alleged attacker loitering at the scene of the crime
+- my understanding is that he is in stable condition, but i fear i may have cost them their trousers. below is a candid photograph of the alleged attacker loitering at the scene of the crime.
 
 <figure style="text-align: center;">
 <img src="solo-after-attack.jpg" alt="innocent until proven guilty" style="width: 400px; max-width: 100%;">
