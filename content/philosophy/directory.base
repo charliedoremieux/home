@@ -1,0 +1,14 @@
+views:
+  - type: table
+    name: View
+    filters:
+      and:
+        - file.folder.endsWith("philosophy")
+        - file.name != "directory.base"
+    order:
+      - file.name
+      - file.ctime
+      - file.tags
+    sort:
+      - property: file.mtime
+        direction: DESC
