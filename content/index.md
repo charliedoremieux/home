@@ -1,8 +1,8 @@
 ---
 publish: true
-title: verschlimmbessern blog.
+title: verschlimmbessern.
 created: 2026-12-21T22:27:53.587Z
-modified: 2026-12-23T10:51:53.180Z
+modified: 2026-12-23T10:59:48.751Z
 ---
 
 # welcome!
@@ -51,7 +51,7 @@ The nice thing is that even by typing this text out that will be read by nobody,
 
 
 
-[^1]: an incitement to violence for friends and critics of automatic indexicals: my academic page was private as of my writing this, but perhaps also as of your reading this. which now is now? discuss.
+[^1]: for friends and critics of automatic indexicals: my academic page was private as of my writing this, but perhaps also as of your reading this. i *intend* for 'now' to pick out *now*. so, which now is now? discuss.
 
 [^2]: you aren't missing out on much. I think this one is more authentically me anyways.
 
