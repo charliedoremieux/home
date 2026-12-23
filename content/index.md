@@ -1,8 +1,8 @@
 ---
 publish: true
-title: charlie's blog.
+title: verschlimmbessern.
 created: 2026-12-21T22:27:53.587Z
-modified: 2026-12-23T18:18:18.606Z
+modified: 2026-12-23T18:19:10.544Z
 ---
 
 # welcome!
