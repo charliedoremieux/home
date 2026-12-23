@@ -1,7 +1,11 @@
 ---
 publish: true
 created: 2026-12-21T18:01:37.972Z
-modified: 2026-12-22T19:34:35.071Z
+modified: 2026-12-23T11:13:06.056Z
+tags:
+  - llm
+  - language
+  - philosophy
 ---
 
 
