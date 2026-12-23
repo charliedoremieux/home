@@ -1,3 +1,10 @@
+properties:
+  file.name:
+    displayName: post title
+  file.ctime:
+    displayName: date
+  file.tags:
+    displayName: tags
 views:
   - type: table
     name: Table
@@ -10,6 +17,10 @@ views:
       - file.ctime
       - file.tags
     sort:
+      - property: file.ctime
+        direction: ASC
+      - property: file.tags
+        direction: ASC
       - property: file.mtime
         direction: DESC
   - type: cards
