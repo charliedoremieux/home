@@ -43,6 +43,21 @@ article img[alt~="left"] {
   overflow: visible;
 }
 
+// Tag pills: match Obsidian's look (no underline, theme-accent blue, regular weight).
+.note-properties .multi-select-pill a.tag-link {
+  text-decoration: none;
+  color: var(--text-accent, #0b68cb);
+  font-weight: 400;
+  &:hover {
+    text-decoration: none;
+  }
+}
+
+// Obsidian darkens the whole pill slightly on hover.
+.note-properties .multi-select-pill:has(a.tag-link):hover {
+  filter: brightness(0.93);
+}
+
 // Decorative image at the foot of the left sidebar, aligned with the title's left edge.
 // Desktop/tablet only: on mobile the sidebar becomes a header row. The explorer shrinks and
 // scrolls itself ("fit" mode), so the image keeps its place at the bottom.
