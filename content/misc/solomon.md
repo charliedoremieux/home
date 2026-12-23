@@ -2,21 +2,24 @@
 publish: true
 description: pictures of and news about my cat
 created: 2026-12-23T10:10:23.661Z
-modified: 2026-12-23T22:57:05.415Z
+modified: 2026-12-23T22:58:43.250Z
 tags:
   - solomon
   - misc
   - photos
 ---
 
-I want to share a few photos of my cat ==Solomon.== He's been a close friend to me for more than 3 years.
+
+# felidae central
+
+I want to share a few photos and news about my cat ==Solomon.== He's been a close friend to me for more than 3 years.
 
 <figure style="text-align: center;">
 <img src="solomon.jpeg" alt="solomon" style="width: 400px; max-width: 100%;">
 <figcaption>an image of solomon</figcaption>
 </figure>
 
-# 23 Dec, 2026
+## 23 dec, 2026
 
 - ==🔴Breaking News:== It is with great sadness that I report that my dear friend ==Oliver Wolf== (pictured below) was **allegedly** scratched by Solomon today.
 
