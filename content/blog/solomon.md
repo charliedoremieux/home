@@ -1,7 +1,8 @@
 ---
 publish: true
+description: pictures of and news about my cat
 created: 2026-12-23T10:10:23.661Z
-modified: 2026-12-23T11:10:42.041Z
+modified: 2026-12-23T11:21:36.248Z
 tags:
   - solomon
 ---
