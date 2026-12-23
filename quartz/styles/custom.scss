@@ -72,3 +72,24 @@ footer {
 .note-properties .multi-select-pill {
   padding-inline-end: 0.65em;
 }
+
+// Pill text sits in a box exactly one line tall that clips its overflow, which cuts off
+// descenders (g, p, q, y). The pill's own vertical padding has room, so let them show.
+.note-properties .multi-select-pill-content {
+  overflow: visible;
+}
+
+// Decorative image at the foot of the left sidebar, aligned with the title's left edge.
+// Desktop/tablet only: on mobile the sidebar becomes a header row. The explorer shrinks and
+// scrolls itself ("fit" mode), so the image keeps its place at the bottom.
+@media all and (min-width: 801px) and (min-height: 640px) {
+  .left.sidebar::after {
+    content: "";
+    flex: 0 0 auto;
+    margin-top: auto;
+    width: min(100%, 9rem);
+    aspect-ratio: 1;
+    background: url("./static/sidebar-face.jpg") center / cover no-repeat;
+    border-radius: 6px;
+  }
+}
