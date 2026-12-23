@@ -70,13 +70,18 @@ article img[alt~="left"] {
   p {
     display: none;
   }
+  // PhilPeople on its own row; "Email" and its "Copy" button share the next one
   ul {
     list-style: none;
     margin: 0;
     padding: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 0.3rem;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: baseline;
+    gap: 0.3rem 0.6rem;
+  }
+  li:first-child {
+    grid-column: 1 / -1;
   }
   li {
     margin: 0;
@@ -84,9 +89,18 @@ article img[alt~="left"] {
     position: relative;
     min-height: 1.4em;
   }
+  // Copy button: copies the address with "(remove me)" dropped (the address is assembled in
+  // the link itself, so it isn't sitting in the page as plain text).
+  li:last-child a {
+    font-size: 0.75rem;
+    color: var(--gray);
+    &:hover {
+      color: var(--secondary);
+    }
+  }
   // The email address is the link's text, hidden; the label reads "Email" and the address
   // pops up on hover/focus. A bare "#" link, so there is no mailto: and no dead-end page.
-  li:last-child a {
+  li:nth-child(2) a {
     font-size: 0;
     text-decoration: none;
     &::before {
@@ -133,8 +147,10 @@ article img[alt~="left"] {
     flex: 0 0 100%;
     margin: 0.75rem 0 0;
     ul {
-      flex-direction: row;
-      gap: 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.3rem 1.25rem;
     }
   }
 }
