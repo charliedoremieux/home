@@ -1,0 +1,17 @@
+views:
+  - type: table
+    name: View
+    filters:
+      and:
+        - file.inFolder("site/misc")
+        - file.ext != "base"
+        - file.name != "index"
+    order:
+      - file.name
+      - tags
+      - file.ctime
+    sort:
+      - property: date
+        direction: DESC
+    columnSize:
+      note.tags: 390

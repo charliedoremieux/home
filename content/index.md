@@ -2,14 +2,14 @@
 publish: true
 title: verschlimmbessern.
 created: 2026-12-21T22:27:53.587Z
-modified: 2026-12-23T14:16:45.899Z
+modified: 2026-12-23T15:13:03.165Z
 ---
 
 # welcome!
 
 Hello, I'm ==Charlie== (/ˈtʃɑːr.li/).
 
-This is an informal fork of my academic site, which may as of right *now*[^1] be unlisted or private.[^2] I'm planning to host some of my notes, teaching materials, and [[blog/directory.base|blog posts]] here, so welcome!
+This is an informal fork of my academic site, which may as of right *now*[^1] be unlisted or private.[^2] I'm planning to host some of my notes, teaching materials, and [[blog/index|blog posts]] here, so welcome!
 
 I decided to title my blog $\textsf{verschlimmbessern}$ to further my professor [Michael Glanzberg](https://philosophy.rutgers.edu/people/regular-faculty/regular-faculty-profile/182-regular-faculty-full-time/1172-blank-faculty-profile-3)'s project of enriching the English lexicon with some expression capturing its meaning.
 
@@ -25,7 +25,7 @@ I think it's a great word, though maybe hard to pronounce for most of us. If any
 
 ## about me
 
-I am a second-year Ph.D. Student in Philosophy at ==🔴Rutgers, New Brunswick.== Before studying philosophy I had many dead-end jobs. Some of them were really fun, most of them were not. Today, I am lucky enough to be paid to read and think about some cool problems in [[philosophy of language]], [[philosophy of AI]], and [[metaphysics]].
+I am a second-year Ph.D. Student in Philosophy at ==🔴Rutgers, New Brunswick.== Before studying philosophy I had many dead-end jobs. Some of them were really fun, most of them were not. Today, I am lucky enough to be paid to read and think about some cool problems in [[philosophy/philosophy of language/index]], [[philosophy/philosophy of ai/index.md]], and [[philosophy/metaphysics/index]].
 
 > [!info] Navigation Info
 > You can check out those pages for some open threads I'm interested in, notes I've collected from selected readings. You can perform a sitewide search from any page by typing `Ctrl + K` on your keyboard.
