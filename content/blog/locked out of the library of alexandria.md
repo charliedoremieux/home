@@ -2,7 +2,7 @@
 publish: true
 description: Thoughts on the End of Anna's Archive
 created: 2026-12-22T19:08:48.380Z
-modified: 2026-12-23T13:10:48.482Z
+modified: 2026-12-23T13:19:13.277Z
 tags:
   - blog
   - internet
@@ -11,7 +11,7 @@ tags:
 
 # The End of Anna's Archive
 
-[Anna's Archive](https://en.wikipedia.org/wiki/Anna%27s_Archive) volunteers have been locked out of their servers. Today I want to talk a little more about this and why I think this is such a colossal tragedy.
+[Anna's Archive](https://en.wikipedia.org/wiki/Anna%27s_Archive) volunteers have been locked out of their servers. I want to talk a little about this and why I think this is such a colossal tragedy.
 
 First, I'd like to say that this kind of enforcement action isn't unique to Anna's Archive. The archive branded itself "the largest truly open library in human history", hosting more than 72 million books and 239 million academic papers. Illegal downloading sites have always popped up and been shut down (though they've rarely been this massive). In some sense, this is part of a digital circle of life: a site hits the scene, gains traction, then creators are arrested and a new crop takes their place.[^1][^2] In fact, Anna's Archive only existed online for a little over 4 years.
 
