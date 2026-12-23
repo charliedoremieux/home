@@ -2,8 +2,8 @@
 publish: true
 description: Thoughts on the End of Anna's Archive
 created: 2026-12-22T19:08:48.380Z
-modified: 2026-12-23T14:37:54.587Z
-published: 2026-12-23T14:37:54.587Z
+modified: 2026-12-23T14:41:40.946Z
+published: 2026-12-23T14:41:40.946Z
 tags:
   - blog
   - internet
@@ -11,9 +11,6 @@ tags:
 socialImage: _system/assets/alexandria burning.jpg
 image: "[[alexandria burning.jpg]]"
 ---
-
-
-![[_system/assets/alexandria burning.jpg|200]]
 
 # The End of Anna's Archive
 
