@@ -2,10 +2,10 @@
 publish: true
 title: verschlimmbessern blog.
 created: 2026-12-21T22:27:53.587Z
-modified: 2026-12-23T10:12:42.766Z
+modified: 2026-12-23T10:24:15.170Z
 ---
 
-# Welcome!
+# welcome!
 
 Hello, I'm Charlie (/ˈtʃɑːr.li/).
 
@@ -23,7 +23,7 @@ I decided to title my blog $\textsf{verschlimmbessern}$ to further my professor 
 
 I think it's a great word, though maybe hard to pronounce for most of us. If any neologists or marketing experts are looking to improve society somewhat, this should be a top priority.
 
-## About Me
+## about me
 
 I am a second-year Ph.D. Student in Philosophy at ==🔴Rutgers, New Brunswick.== Before studying philosophy I had many dead-end jobs. Some of them were really fun, most of them were not. Today, I am lucky enough to be paid to read and think about some cool problems in [[philosophy of language]], [[philosophy of AI]], and [[metaphysics]].
 
@@ -34,7 +34,7 @@ I am a second-year Ph.D. Student in Philosophy at ==🔴Rutgers, New Brunswick.=
 
 Outside of philosophy, I love talking and thinking about movies, being with my cat [[solomon|Solomon]], and public outreach (I'm presently on hiatus from my local 'food not bombs' chapter).
 
-## About this site
+## about this site
 
 I began exploring my own website in response to two things:
 
@@ -46,7 +46,7 @@ As it stands, I haven't made much progress unlinking myself from the internet mo
 
 The nice thing is that even by typing this text out that will be read by nobody, I already feel like I'm making progress on my third goal. As I continue working through my feelings, I hope to share some of my experiences with and progress overcoming writing/academic anxiety. We'll see how that goes.
 
-> [!important]
+> [!question] site info
 > This website is made with [Quartz](https://quartz.jzhao.xyz/) using Alex Kautz's Logseq-ish [theme](https://github.com/AlexKautz/obsidian-logseqish-theme). You can follow that link to find out how to edit your own website directly from [Obsidian](https://obsidian.md/), a note-taking app.
 
 
