@@ -3,9 +3,7 @@ views:
     name: View
     filters:
       and:
-        - file.inFolder("site/misc")
-        - file.ext != "base"
-        - file.name != "index"
+        - file.tags.contains("#misc")
     order:
       - file.name
       - tags
