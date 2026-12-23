@@ -164,3 +164,17 @@ article img[alt~="left"] {
 article:has(.markdown-preview-view > *) + .page-listing {
   display: none;
 }
+
+// Audio embeds: a small, light player instead of a full-width dark bar.
+article audio {
+  display: block;
+  width: 14rem;
+  max-width: 100%;
+  height: 32px;
+  color-scheme: light;
+  border-radius: 16px;
+  opacity: 0.9;
+}
+:root[saved-theme="dark"] article audio {
+  color-scheme: dark;
+}
