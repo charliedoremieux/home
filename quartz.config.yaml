@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: charlie d.
+  pageTitle: charlie's blog
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
@@ -200,7 +200,7 @@ plugins:
     enabled: true
     options:
       links:
-        "charlie.dore(remove me)mieux@rutgers.edu": "#"
+        "tp5od1(remove me)8co@mozmail.com": "#"
     layout:
       position: footer
       priority: 50
