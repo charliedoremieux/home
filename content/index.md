@@ -3,8 +3,6 @@ publish: true
 title: verschlimmbessern.
 created: 2026-12-21T22:27:53.587Z
 modified: 2026-12-23T14:16:45.899Z
-published: 2026-12-23T14:16:45.899Z
-header-includes:
 ---
 
 # welcome!
