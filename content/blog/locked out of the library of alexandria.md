@@ -2,7 +2,7 @@
 publish: true
 description: Thoughts on the End of Anna's Archive
 created: 2026-12-22T19:08:48.380Z
-modified: 2026-12-23T12:44:07.011Z
+modified: 2026-12-23T13:08:11.793Z
 tags:
   - blog
   - internet
@@ -13,9 +13,9 @@ tags:
 
 [Anna's Archive](https://en.wikipedia.org/wiki/Anna%27s_Archive) volunteers have been locked out of their servers. Today I want to talk a little more about this and why I think this is such a colossal tragedy.
 
-First, I'd like to say that this kind of enforcement action isn't unique to Anna's Archive. The archive branded itself "the largest truly open library in human history", hosting more than 72 million books and 239 million academic papers. Illegal downloading sites have always popped up and been shut down (though they've rarely been this massive). In some sense, this is part of a digital cirle of life: a site hits the scene, gains traction, then creators are arrested and a new crop take their places.[^1][^2] In fact, Anna's Archive only existed online for a little over 4 years.
+First, I'd like to say that this kind of enforcement action isn't unique to Anna's Archive. The archive branded itself "the largest truly open library in human history", hosting more than 72 million books and 239 million academic papers. Illegal downloading sites have always popped up and been shut down (though they've rarely been this massive). In some sense, this is part of a digital circle of life: a site hits the scene, gains traction, then creators are arrested and a new crop takes their place.[^1][^2] In fact, Anna's Archive only existed online for a little over 4 years.
 
-The real loss are the files. The data unique to Anna's Archive was 301 TB.[^5] A "small" fraction of the full 1.1 PB they tracked on their website, but still a monumental loss to human knowledge.
+The real loss is the files. The data unique to Anna's Archive was 301 TB.[^5] A "small" fraction of the full 1.1 PB they tracked on their website, but still a monumental loss to human knowledge.
 
 ![[_system/assets/Pasted image 20261223122655.png|Anna's Splashpage]]
 
@@ -25,26 +25,26 @@ We don't always know what files are lost when a site goes down -- maybe weird po
 
 ## American Silent Film
 
-Between the years of 1912 and 1929 there were nearly 11,000 silent films made in the United States. According to historian David Pierce, roughly **70 percent** of those feature-length films are completely lost to time.[^3]
+Between 1912 and 1929, nearly 11,000 silent films were made in the United States. According to historian David Pierce, roughly **70 percent** of those feature-length films are completely lost to time.[^3]
 
-Pierce's survey concludes that these the following "notable films"[^4] of that era are lost in their complete form: *The Great Gatsby* (1926), *The Patriot* (1928), 85 percent of feature-length films starring Tom Mix, "Hollywood's first cowboy star"[^4], to name a few. Some of the earliest feature films by women filmmakers were also been lost in their complete forms: *Cleopatra* (1917), *Eighty Million Women Want?* (1913) (featuring British suffragette Emmeline Pankhurst), the films of Clara Bow, etc.
+Pierce's survey concludes that these "notable films"[^4] are lost in their complete form: *The Great Gatsby* (1926), *The Patriot* (1928), 85 percent of feature-length films starring Tom Mix, "Hollywood's first cowboy star"[^4], to name a few. Some of the earliest feature films by women filmmakers were also lost in their complete forms: *Cleopatra* (1917), *Eighty Million Women Want?* (1913) (featuring British suffragette Emmeline Pankhurst), the films of Clara Bow, etc.
 
 For some reason, film archivists in the Czech Republic had a collection of American silent films rivaling that of the United States.
 
 ## The Ocean Full of Bowling Balls
 
-"The Ocean Full of Bowling Balls" is one of J.D. Salinger's unpublished stories. He left the story to Princeton University, which now *protects* the only known copies in its Firestone Library.[^6] The manuscript is not permitted to be published until 50 years after his death (January 27, 2060), per the terms of Salinger's donation.[^7] However, if one found themselves in Princeton, New Jersey, they could make an appointment to read the story at the Princeton library and under supervision, as ==Kristopher Jansma== did:
+"The Ocean Full of Bowling Balls" is one of J.D. Salinger's unpublished stories. He left the story to Princeton University, which now *protects* the only known copies in its Firestone Library.[^6] The manuscript is not permitted to be published until 50 years after his death (January 27, 2060), per the terms of Salinger's donation.[^7] However, if one found oneself in Princeton, New Jersey, they could make an appointment to read the story at the Princeton library and under supervision, as ==Kristopher Jansma== did:
 
 > [!quote]
-> Could I copy whole paragraphs, then pages?  If I swallowed my thumb drive, would the files survive a little internal digestion?  I envisioned angry librarians smashing my laptop to pieces.  I’d have to hit “save” every ten seconds.
+> Could I copy whole paragraphs, then pages? If I swallowed my thumb drive, would the files survive a little internal digestion? I envisioned angry librarians smashing my laptop to pieces. I'd have to hit "save" every ten seconds.
 >
-> Some time passed before a new librarian arrived and made a beeline for me. “You’re not allowed to use your laptop with the Salinger,” she informed me.  Heart pounding, I closed it up.
+> Some time passed before a new librarian arrived and made a beeline for me. "You're not allowed to use your laptop with the Salinger," she informed me. Heart pounding, I closed it up.
 > 
 > From [*Saving Salinger*](https://themillions.com/2011/02/saving-salinger.html)
 
-Jansma's experience makes it all the more incredible that in November 2013, the manuscript of "The Ocean Full of Bowling Balls" made available on the torrenting site what.cd along with two other unpublished stories.[^8]
+In November 2013, the manuscript of "The Ocean Full of Bowling Balls" was made leaked and available on the torrenting site [what.cd](https://en.wikipedia.org/wiki/What.CD) along with two other unpublished stories.[^8] It was, for a brief time, available to people across the world. 
 
-what.cd was shut down by French authorities in November 2016. It is no longer available online. Salinger fans will need to wait 34 years. Or go to Jersey. Tough call.
+French authorities shut down [what.cd](https://en.wikipedia.org/wiki/What.CD) in November 2016. "The Ocean Full of Bowling Balls" is no longer available online. Salinger fans will need to wait 34 years. Or come to Jersey --difficult Call.
 
 ## Anna's Archive
 
@@ -52,11 +52,11 @@ what.cd was shut down by French authorities in November 2016. It is no longer av
 
 <iframe src="https://thelastshelf.org/map/" width="100%" height="900" style="border:0" loading="lazy"></iframe>
 
-Each of the gray dots represent batches of files which are no longer downloadable. They have disappeared from the internet. Gone. Each of the red files are being maintained by a single seeder (uploader). In most cases, these files are also inaccessible.
+Each gray dot represents batches of files that are no longer downloadable. As of my writing this, that represents 57.6 TB of files. They have disappeared from the internet. Gone. Each red file is maintained by a single seeder (uploader). As of 23 Dec, 2026, Anna's Archive is a forest fire.
 
-Up to 50 percent of scholarly articles are behind paywalls.[^10] Anna's Archive had been the only way some researchers were able to access articles and scholarly materials. Not all of them can scrape through unnamed torrents. Anna's was a layman friendly way of finding essential resources. I share the anxieties I've seen online about how much harder it has become, overnight, for scholars to carry out their research. But I also worry about regular people. Those who were looking for knowledge, but also the ones who were looking for weird porn.
+Up to 50 percent of scholarly articles are behind paywalls.[^10] Anna's Archive had been the only way some researchers could access articles and scholarly materials. Not all of them can scrape through unnamed torrents. Anna's was a layman-friendly way to find essential resources. I share the anxieties I've seen online about how much harder it has become, overnight, for scholars to carry out their research. But I also worry about regular people --those who wanted to read romantasy, old magazines, even also the ones who were looking for weird porn. A part of our history is locked away on some server.
 
-There was something really special on the internet, and it is gone now.
+There was something really special on the internet, and now it is gone.
 
 
 [^1]: https://en.wikipedia.org/wiki/The_Pirate_Bay_raid
