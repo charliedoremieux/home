@@ -200,10 +200,11 @@ plugins:
     enabled: true
     options:
       links:
+        PhilPeople: "https://philpeople.org/profiles/charlie-doremieux"
         "tp5od1(remove me)8co@mozmail.com": "#"
     layout:
-      position: footer
-      priority: 50
+      position: left
+      priority: 60
   - source: "@quartz-community/recent-notes"
     enabled: false
   - source: "@quartz-community/spacer"
