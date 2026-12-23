@@ -1,6 +1,6 @@
 views:
   - type: table
-    name: View
+    name: Table
     filters:
       and:
         - file.name != "posts.base"
@@ -12,3 +12,8 @@ views:
     sort:
       - property: file.mtime
         direction: DESC
+  - type: cards
+    name: Card
+    filters:
+      and:
+        - file.tags.contains("blog")
