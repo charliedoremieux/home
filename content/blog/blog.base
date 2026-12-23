@@ -1,0 +1,14 @@
+views:
+  - type: table
+    name: View
+    filters:
+      and:
+        - file.folder == "site/blog"
+        - file.name != "blog.base"
+    order:
+      - file.name
+      - file.ctime
+      - file.tags
+    sort:
+      - property: file.mtime
+        direction: DESC
