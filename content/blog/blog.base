@@ -3,7 +3,7 @@ views:
     name: View
     filters:
       and:
-        - file.folder == "site/blog"
+        - file.folder.endsWith("blog")
         - file.name != "blog.base"
     order:
       - file.name
