@@ -2,7 +2,7 @@
 publish: true
 description: Thoughts on the End of Anna's Archive
 created: 2026-12-22T19:08:48.380Z
-modified: 2026-12-23T14:42:47.547Z
+modified: 2026-12-23T19:48:22.511Z
 tags:
   - blog
   - internet

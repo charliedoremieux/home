@@ -2,7 +2,7 @@
 publish: true
 title: verschlimmbessern.
 created: 2026-12-21T22:27:53.587Z
-modified: 2026-12-23T19:46:57.465Z
+modified: 2026-12-23T19:52:50.147Z
 ---
 
 # welcome!
@@ -12,6 +12,8 @@ Hello, I'm ==Charlie== (/ˈtʃɑːr.li/).
 This is an informal fork of my academic site, which may as of right *now*[^1] be unlisted or private.[^2] I'm planning to host some of my notes, teaching materials, and [[blog/index|blog posts]] here, so welcome!
 
 I decided to title my blog '$\textsf{verschlimmbessern}$' to further my professor [Michael Glanzberg](https://philosophy.rutgers.edu/people/regular-faculty/regular-faculty-profile/182-regular-faculty-full-time/1172-blank-faculty-profile-3)'s project of enriching the English lexicon with some expression capturing its meaning.
+
+![[_system/assets/De-verschlimmbessern.ogg]]
 
 > [!info] Etymology + Definition
 > Blend of *verschlimmern* (“to make worse”) +‎ *verbessern* (“to improve").
