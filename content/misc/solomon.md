@@ -2,7 +2,7 @@
 publish: true
 description: pictures of and news about my cat
 created: 2026-12-23T10:10:23.661Z
-modified: 2026-12-23T22:48:37.408Z
+modified: 2026-12-23T22:50:50.009Z
 tags:
   - solomon
   - misc
@@ -23,5 +23,5 @@ I want to share a few photos of my cat ==Solomon.== He's been a close friend to 
 
 <figure style="text-align: center;">
 <img src="charlie with oliver.jpeg" alt="photo of oliver and i" style="width: 400px; max-width: 100%;">
-<figcaption>an image of solomon</figcaption>
+<figcaption>oliver mere weeks before brutal mauling</figcaption>
 </figure>
