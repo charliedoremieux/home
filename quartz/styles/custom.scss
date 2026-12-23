@@ -67,3 +67,8 @@ footer {
 .note-properties a.internal.tag-link.note-properties-tag::before {
   content: none;
 }
+
+// The theme pads only the left of the pill (via the text's margin); mirror it on the right.
+.note-properties .multi-select-pill {
+  padding-inline-end: 0.65em;
+}
