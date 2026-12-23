@@ -2,7 +2,7 @@
 publish: true
 title: verschlimmbessern.
 created: 2026-12-23T20:25:42.546Z
-modified: 2026-12-23T20:30:03.471Z
+modified: 2026-12-23T21:09:35.021Z
 ---
 
 # welcome!
@@ -34,7 +34,7 @@ I am a second-year Ph.D. Student in Philosophy at ==🔴Rutgers, New Brunswick.=
 > 
 > If you're looking for something less serious, check out my links and fun facts!
 
-Outside of philosophy, I love talking and thinking about movies, being with my cat [[solomon|Solomon]], and public outreach (I'm presently on hiatus from my local 'food not bombs' chapter).
+Outside of philosophy, I love talking and thinking about movies, being with my cat [[solomon|Solomon]], and public outreach (I'm presently on hiatus from my local 'food not bombs' chapter). You can see some of my other interests [[misc/index|here]].
 
 ## about this site
 
