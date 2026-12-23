@@ -2,7 +2,7 @@
 publish: true
 description: Thoughts on the End of Anna's Archive
 created: 2026-12-22T19:08:48.380Z
-modified: 2026-12-23T12:31:15.109Z
+modified: 2026-12-23T12:44:07.011Z
 tags:
   - blog
   - internet
@@ -29,13 +29,13 @@ Between the years of 1912 and 1929 there were nearly 11,000 silent films made in
 
 Pierce's survey concludes that these the following "notable films"[^4] of that era are lost in their complete form: *The Great Gatsby* (1926), *The Patriot* (1928), 85 percent of feature-length films starring Tom Mix, "Hollywood's first cowboy star"[^4], to name a few. Some of the earliest feature films by women filmmakers were also been lost in their complete forms: *Cleopatra* (1917), *Eighty Million Women Want?* (1913) (featuring British suffragette Emmeline Pankhurst), the films of Clara Bow, etc.
 
-For some reason, film archivists in the Czech Republic had collection of American silent films rivaling that of the United States.
+For some reason, film archivists in the Czech Republic had a collection of American silent films rivaling that of the United States.
 
 ## The Ocean Full of Bowling Balls
 
 "The Ocean Full of Bowling Balls" is one of J.D. Salinger's unpublished stories. He left the story to Princeton University, which now *protects* the only known copies in its Firestone Library.[^6] The manuscript is not permitted to be published until 50 years after his death (January 27, 2060), per the terms of Salinger's donation.[^7] However, if one found themselves in Princeton, New Jersey, they could make an appointment to read the story at the Princeton library and under supervision, as ==Kristopher Jansma== did:
 
-> [!quote] From "Saving Salinger"
+> [!quote]
 > Could I copy whole paragraphs, then pages?  If I swallowed my thumb drive, would the files survive a little internal digestion?  I envisioned angry librarians smashing my laptop to pieces.  I’d have to hit “save” every ten seconds.
 >
 > Some time passed before a new librarian arrived and made a beeline for me. “You’re not allowed to use your laptop with the Salinger,” she informed me.  Heart pounding, I closed it up.
@@ -44,7 +44,7 @@ For some reason, film archivists in the Czech Republic had collection of America
 
 Jansma's experience makes it all the more incredible that in November 2013, the manuscript of "The Ocean Full of Bowling Balls" made available on the torrenting site what.cd along with two other unpublished stories.[^8]
 
-what.cd was shut down by French authorities in November 2016. Eager Salinger fans will need to wait. Or go to Jersey. Tough call.
+what.cd was shut down by French authorities in November 2016. It is no longer available online. Salinger fans will need to wait 34 years. Or go to Jersey. Tough call.
 
 ## Anna's Archive
 
@@ -52,25 +52,12 @@ what.cd was shut down by French authorities in November 2016. Eager Salinger fan
 
 <iframe src="https://thelastshelf.org/map/" width="100%" height="900" style="border:0" loading="lazy"></iframe>
 
-Each of the gray dots represent batches of files which are no longer downloadable. They are gone.
+Each of the gray dots represent batches of files which are no longer downloadable. They have disappeared from the internet. Gone. Each of the red files are being maintained by a single seeder (uploader). In most cases, these files are also inaccessible.
 
-Up to \~50% of scholarly articles are behind paywalls.[^10] Sites like Anna's Archive have been the only way some researchers are able to access articles and scholarly materials.
+Up to 50 percent of scholarly articles are behind paywalls.[^10] Anna's Archive had been the only way some researchers were able to access articles and scholarly materials. Not all of them can scrape through unnamed torrents. Anna's was a layman friendly way of finding essential resources. I share the anxieties I've seen online about how much harder it has become, overnight, for scholars to carry out their research. But I also worry about regular people. Those who were looking for knowledge, but also the ones who were looking for weird porn.
 
-I'm share the anxiety that  worrying about how scholars will carry out their research without these archives, but I'm also worried about people 
+There was something really special on the internet, and it is gone now.
 
-My feelings
-
-> Due to what appears to be an enforcement action, we are locked out of our servers. The volunteering team is fine, but without our servers or access to the data, we are unable to continue operations. This will likely be the end of Anna's Archive.
-> 
-> Our data has for the most part been backed up by volunteers and a small number of companies. We will explore options to ensure its long-term preservation.
-> 
-> As for donations, we are for the most part locked out of those too. The donations each month were barely enough to keep the servers running. We have a small amount of savings, which we will deploy towards long-term preservation.
-> 
-> Unfortunately, we won't be able to refund any donations. If some day we are able to continue, we will do our best to honor existing memberships. We understand this is incredibly frustrating, and we are very sorry[...]
-> 
-> From the bottom of our heart, thank you for the support over the years. Together we made a huge difference in preservation of humanity's legacy. With our last bits of time and money, our volunteer team is dedicated to ensuring this effort won't go to waste.
-> 
-> \- Anna and the team
 
 [^1]: https://en.wikipedia.org/wiki/The_Pirate_Bay_raid
 
