@@ -2,7 +2,7 @@
 publish: true
 description: Thoughts on the End of Anna's Archive
 created: 2026-12-22T19:08:48.380Z
-modified: 2026-12-23T12:29:48.792Z
+modified: 2026-12-23T12:31:15.109Z
 tags:
   - blog
   - internet
@@ -15,7 +15,7 @@ tags:
 
 First, I'd like to say that this kind of enforcement action isn't unique to Anna's Archive. The archive branded itself "the largest truly open library in human history", hosting more than 72 million books and 239 million academic papers. Illegal downloading sites have always popped up and been shut down (though they've rarely been this massive). In some sense, this is part of a digital cirle of life: a site hits the scene, gains traction, then creators are arrested and a new crop take their places.[^1][^2] In fact, Anna's Archive only existed online for a little over 4 years.
 
-The real loss, as far as I'm concerned, are the files. The data unique to Anna's Archive was 301 TB.[^5] A "small" fraction of the full 1.1 PB they tracked on their website, but still a monumental loss to human knowledge.
+The real loss are the files. The data unique to Anna's Archive was 301 TB.[^5] A "small" fraction of the full 1.1 PB they tracked on their website, but still a monumental loss to human knowledge.
 
 ![[_system/assets/Pasted image 20261223122655.png|Anna's Splashpage]]
 
