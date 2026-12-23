@@ -28,3 +28,6 @@ views:
     filters:
       and:
         - file.tags.contains("blog")
+    order:
+      - file.name
+      - image
