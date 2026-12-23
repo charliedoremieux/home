@@ -154,3 +154,13 @@ article img[alt~="left"] {
     }
   }
 }
+
+// Bases are shown through a folder's index note, so keep the raw .base entries out of the explorer.
+.explorer li.nav-file:has(> a[href$=".base"]) {
+  display: none;
+}
+
+// A folder with its own index note shows that instead of Quartz's automatic listing under it.
+article:has(.markdown-preview-view > *) + .page-listing {
+  display: none;
+}
