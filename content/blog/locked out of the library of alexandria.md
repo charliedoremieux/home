@@ -2,7 +2,7 @@
 publish: true
 description: Thoughts on the End of Anna's Archive
 created: 2026-12-22T19:08:48.380Z
-modified: 2026-12-23T13:08:11.793Z
+modified: 2026-12-23T13:10:48.482Z
 tags:
   - blog
   - internet
@@ -54,7 +54,7 @@ French authorities shut down [what.cd](https://en.wikipedia.org/wiki/What.CD) in
 
 Each gray dot represents batches of files that are no longer downloadable. As of my writing this, that represents 57.6 TB of files. They have disappeared from the internet. Gone. Each red file is maintained by a single seeder (uploader). As of 23 Dec, 2026, Anna's Archive is a forest fire.
 
-Up to 50 percent of scholarly articles are behind paywalls.[^10] Anna's Archive had been the only way some researchers could access articles and scholarly materials. Not all of them can scrape through unnamed torrents. Anna's was a layman-friendly way to find essential resources. I share the anxieties I've seen online about how much harder it has become, overnight, for scholars to carry out their research. But I also worry about regular people --those who wanted to read romantasy, old magazines, even also the ones who were looking for weird porn. A part of our history is locked away on some server.
+Up to 50 percent of scholarly articles are behind paywalls.[^10] Anna's Archive had been the only way some researchers could access articles and scholarly materials. Not all of them can scrape through unnamed torrents. Anna's was a layman-friendly way to find essential resources. I share the anxieties I've seen online about how much harder it has become, overnight, for scholars to carry out their research. But I also worry about regular people --those who were looking for knowledge or old novels, but also the ones who were looking for weird porn. A part of our humanity is locked away on some server.
 
 There was something really special on the internet, and now it is gone.
 
