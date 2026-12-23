@@ -7,8 +7,9 @@ views:
         - file.name != "directory.base"
     order:
       - file.name
-      - file.ctime
       - file.tags
     sort:
+      - property: file.ctime
+        direction: DESC
       - property: file.mtime
         direction: DESC
