@@ -2,14 +2,14 @@
 publish: true
 title: verschlimmbessern.
 created: 2026-12-21T22:27:53.587Z
-modified: 2026-12-23T14:07:58.739Z
+modified: 2026-12-23T14:11:23.040Z
 ---
 
 # welcome!
 
 Hello, I'm ==Charlie== (/ˈtʃɑːr.li/).
 
-This is an informal fork of my academic site, which may as of right *now*[^1] be unlisted or private.[^2] I'm planning to host some of my notes, teaching materials, and [[blog/directory.base|blog posts]] here, so welcome!
+This is an informal fork of my academic site, which may as of right *now*[^1] be unlisted or private.[^2] I'm planning to host some of my notes, teaching materials, and [[posts.base|blog posts]] here, so welcome!
 
 I decided to title my blog $\textsf{verschlimmbessern}$ to further my professor [Michael Glanzberg](https://philosophy.rutgers.edu/people/regular-faculty/regular-faculty-profile/182-regular-faculty-full-time/1172-blank-faculty-profile-3)'s project of enriching the English lexicon with some expression capturing its meaning.
 
@@ -39,7 +39,7 @@ Outside of philosophy, I love talking and thinking about movies, being with my c
 I began exploring my own website in response to two things:
 
 1. My missing an era of flash websites and blogs I got to visit as a kid, before everything became reddit and facebook.
-2. Difficult feelings I had (and continue to have) with Substack's [moderation policy](https://web.archive.org/web/20260212075612/https://www.theatlantic.com/ideas/archive/2023/11/substack-extremism-nazi-white-supremacy-newsletters/676156/).
+2. Difficult feelings I had (and continue to have) with substack's [moderation policy](https://web.archive.org/web/20260212075612/https://www.theatlantic.com/ideas/archive/2023/11/substack-extremism-nazi-white-supremacy-newsletters/676156/).
 3. Insecurity and anxiety about my writing.
 
 As it stands, I haven't made much progress unlinking myself from the internet monoculture or determining what to do *qua* Substack.

@@ -3,8 +3,9 @@ views:
     name: View
     filters:
       and:
-        - file.folder.endsWith("philosophy")
+        - file.name != "index.md"
         - file.name != "directory.base"
+        - file.tags.contains("blog")
     order:
       - file.name
       - file.tags

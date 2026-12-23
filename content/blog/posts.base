@@ -1,0 +1,14 @@
+views:
+  - type: table
+    name: View
+    filters:
+      and:
+        - file.name != "posts.base"
+        - file.tags.contains("blog")
+    order:
+      - file.name
+      - file.ctime
+      - file.tags
+    sort:
+      - property: file.mtime
+        direction: DESC
