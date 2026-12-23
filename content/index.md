@@ -1,8 +1,8 @@
 ---
 publish: true
 title: verschlimmbessern.
-created: 2026-12-21T22:27:53.587Z
-modified: 2026-12-23T19:52:50.147Z
+created: 2026-12-23T20:25:42.546Z
+modified: 2026-12-23T20:30:03.471Z
 ---
 
 # welcome!
@@ -13,13 +13,13 @@ This is an informal fork of my academic site, which may as of right *now*[^1] be
 
 I decided to title my blog '$\textsf{verschlimmbessern}$' to further my professor [Michael Glanzberg](https://philosophy.rutgers.edu/people/regular-faculty/regular-faculty-profile/182-regular-faculty-full-time/1172-blank-faculty-profile-3)'s project of enriching the English lexicon with some expression capturing its meaning.
 
-![[_system/assets/De-verschlimmbessern.ogg]]
-
 > [!info] Etymology + Definition
 > Blend of *verschlimmern* (“to make worse”) +‎ *verbessern* (“to improve").
 > 
 > > 1. to make something worse in an honest but failed attempt to improve it.
 > > 2. to edit a text and thereby unintentionally distort it.
+> 
+> ![[_system/assets/De-verschlimmbessern.ogg]]
 > 
 > From [*wikitionary*](https://en.wiktionary.org/wiki/verschlimmbessern).
 
