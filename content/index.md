@@ -2,7 +2,7 @@
 publish: true
 title: verschlimmbessern.
 created: 2026-12-21T22:27:53.587Z
-modified: 2026-12-23T11:06:19.170Z
+modified: 2026-12-23T14:07:58.739Z
 ---
 
 # welcome!
@@ -39,7 +39,7 @@ Outside of philosophy, I love talking and thinking about movies, being with my c
 I began exploring my own website in response to two things:
 
 1. My missing an era of flash websites and blogs I got to visit as a kid, before everything became reddit and facebook.
-2. Difficult feelings I had (and continue to have) with Substack's [moderation policy]([https://www.theatlantic.com/ideas/archive/2023/11/substack-extremism-nazi-white-supremacy-newsletters/676156/](https://web.archive.org/web/20260212075612/https://www.theatlantic.com/ideas/archive/2023/11/substack-extremism-nazi-white-supremacy-newsletters/676156/)).
+2. Difficult feelings I had (and continue to have) with Substack's [moderation policy](https://web.archive.org/web/20260212075612/https://www.theatlantic.com/ideas/archive/2023/11/substack-extremism-nazi-white-supremacy-newsletters/676156/).
 3. Insecurity and anxiety about my writing.
 
 As it stands, I haven't made much progress unlinking myself from the internet monoculture or determining what to do *qua* Substack.
