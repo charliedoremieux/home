@@ -2,13 +2,16 @@
 publish: true
 description: Thoughts on the End of Anna's Archive
 created: 2026-12-22T19:08:48.380Z
-modified: 2026-12-23T14:33:37.043Z
+modified: 2026-12-23T14:34:55.236Z
 tags:
   - blog
   - internet
   - piracy
 socialImage: _system/assets/alexandria burning.jpg
 ---
+
+
+![[_system/assets/alexandria burning.jpg]]
 
 # The End of Anna's Archive
 
