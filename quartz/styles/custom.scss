@@ -62,3 +62,8 @@ footer {
     text-decoration: none;
   }
 }
+
+// Properties panel: Obsidian shows property tags without a leading "#".
+.note-properties a.internal.tag-link.note-properties-tag::before {
+  content: none;
+}
