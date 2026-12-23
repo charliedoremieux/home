@@ -251,6 +251,12 @@ plugins:
       position: afterBody
       priority: 50
       display: all
+  - source: github:hyodoarch/quartz-image-captions
+    enabled: true
+    order: 35
+  - source: github:hyodoarch/quartz-image-grid-captions
+    enabled: true
+    order: 70
 layout:
   groups:
     toolbar:
