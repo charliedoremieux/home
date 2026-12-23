@@ -2,12 +2,12 @@
 publish: true
 title: verschlimmbessern blog.
 created: 2026-12-21T22:27:53.587Z
-modified: 2026-12-23T10:24:15.170Z
+modified: 2026-12-23T10:51:53.180Z
 ---
 
 # welcome!
 
-Hello, I'm Charlie (/ˈtʃɑːr.li/).
+Hello, I'm ==Charlie== (/ˈtʃɑːr.li/).
 
 This is an informal fork of my academic site, which may as of right *now*[^1] be unlisted or private.[^2] I'm planning to host some of my notes, teaching materials, and blog posts here, so welcome!
 
