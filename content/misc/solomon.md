@@ -2,7 +2,7 @@
 publish: true
 description: pictures of and news about my cat
 created: 2026-12-23T10:10:23.661Z
-modified: 2026-12-23T23:26:43.636Z
+modified: 2026-12-24T00:11:37.632Z
 tags:
   - solomon
   - misc
@@ -28,7 +28,7 @@ i want to share a few photos and news about my cat ==solomon==. he's been a clos
 <figcaption>oliver mere weeks before brutal mauling</figcaption>
 </figure>
 
-- my understanding is that he is in stable condition, but i fear i may have cost them their trousers. below is a candid photograph of the alleged attacker loitering at the scene of the crime.
+- my understanding is that he is in stable condition, and is oliver too. however, i fear i may have cost them their trousers. below is a candid photograph of the alleged attacker loitering at the scene of the crime.
 
 <figure style="text-align: center;">
 <img src="solo-after-attack.jpg" alt="innocent until proven guilty" style="width: 400px; max-width: 100%;">
