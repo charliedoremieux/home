@@ -200,9 +200,10 @@ plugins:
     enabled: true
     options:
       links:
-        PhilPeople: "https://philpeople.org/profiles/charlie-doremieux"
-        "tp5od1(remove me)8co@mozmail.com": "#"
-        Copy: "javascript:void(navigator.clipboard.writeText('tp5od1'+'8co@mozmail.com').then(function(){var a=document.querySelector('.left.sidebar footer li:last-child a');var t=a.textContent;a.textContent='Copied';setTimeout(function(){a.textContent=t},1500)}))"
+        substack: "https://substack.com/@cavendishes"
+        philpeople: "https://philpeople.org/profiles/charlie-doremieux"
+        "tp5od1 (remove me) 8co[at]mozmail.com": "#"
+        copy: "javascript:void(navigator.clipboard.writeText('tp5od1 (remove me) 8co[at]mozmail.com').then(function(){var a=document.querySelector('.left.sidebar footer li:last-child a');var t=a.textContent;a.textContent='copied';setTimeout(function(){a.textContent=t},1500)}))"
     layout:
       position: left
       priority: 60
