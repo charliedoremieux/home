@@ -2,7 +2,7 @@
 publish: true
 description: Thoughts on the End of Anna's Archive
 created: 2026-12-22T19:08:48.380Z
-modified: 2026-12-24T09:31:08.914Z
+modified: 2026-12-24T09:31:40.318Z
 tags:
   - blog
   - internet
@@ -48,7 +48,7 @@ French authorities shut down [what.cd](https://en.wikipedia.org/wiki/What.CD) in
 
 I want to share a heartbreaking element visualizing the data loss:[^10]
 
-Each gray dot represents a batch of files that is no longer downloadable. As of this writing, that amounts to 57.6 TB of data. They have disappeared from the internet. Gone. Each red file is maintained by a single seeder (uploader). Anna’s Archive is an 874 TB forest fire.
+Each gray dot represents a batch of files that is no longer available for download. As of this writing, that amounts to 57.6 TB of data. They have disappeared from the internet. Gone. Each red file is maintained by a single seeder (uploader). Anna’s Archive is an 874 TB forest fire.
 
 <iframe src="https://thelastshelf.org/map/" width="100%" height="900" style="border:0" loading="lazy"></iframe>
 
