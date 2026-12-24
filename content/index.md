@@ -2,7 +2,7 @@
 publish: true
 title: verschlimmbessern.
 created: 2026-12-23T20:25:42.546Z
-modified: 2026-12-23T21:09:35.021Z
+modified: 2026-12-24T00:29:12.794Z
 ---
 
 # welcome!
@@ -24,6 +24,12 @@ I decided to title my blog '$\textsf{verschlimmbessern}$' to further my professo
 > From [*wikitionary*](https://en.wiktionary.org/wiki/verschlimmbessern).
 
 I think it's a great word, though maybe hard to pronounce for most of us. If any neologists or marketing experts are looking to improve society somewhat, this should be a top priority.
+
+## recent posts
+
+sample some of my most recent edits!
+
+![[recent.base]]
 
 ## about me
 

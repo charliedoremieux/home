@@ -1,0 +1,22 @@
+views:
+  - type: table
+    name: View
+    filters:
+      and:
+        - file.ext == "md"
+        - publish == true
+        - file.name != "index"
+    order:
+      - file.name
+      - file.mtime
+      - tags
+    sort:
+      - property: file.mtime
+        direction: DESC
+      - property: tags
+        direction: ASC
+    limit: 3
+    columnSize:
+      file.name: 298
+      file.mtime: 186
+      note.tags: 296
