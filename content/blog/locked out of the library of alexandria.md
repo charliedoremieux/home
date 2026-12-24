@@ -1,8 +1,8 @@
 ---
 publish: true
-description: Thoughts on the End of Anna's Archive
+description: thoughts on the end of Anna's Archive
 created: 2026-12-22T19:08:48.380Z
-modified: 2026-12-24T09:31:40.318Z
+modified: 2026-12-24T09:38:24.630Z
 tags:
   - blog
   - internet
@@ -17,7 +17,7 @@ First, I’d like to say that this kind of enforcement action isn’t unique to 
 
 The real loss is the files. The data unique to Anna’s Archive was 301 TB.[^3] A “small” fraction of the full 1.1 PB they tracked on their website, but still a monumental loss to human knowledge.
 
-[[anna-splashpage.png]]
+![[_system/assets/anna-splashpage.png]]
 
 We don’t always know what files are lost when a site goes down -- maybe weird porn,[^4] some viruses, whatever. So it isn’t unreasonable to ask:
 
