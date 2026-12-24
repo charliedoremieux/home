@@ -2,7 +2,7 @@
 publish: true
 title: verschlimmbessern.
 created: 2026-12-23T20:25:42.546Z
-modified: 2026-12-24T00:29:12.794Z
+modified: 2026-12-24T00:31:33.637Z
 ---
 
 # welcome!
@@ -25,12 +25,6 @@ I decided to title my blog '$\textsf{verschlimmbessern}$' to further my professo
 
 I think it's a great word, though maybe hard to pronounce for most of us. If any neologists or marketing experts are looking to improve society somewhat, this should be a top priority.
 
-## recent posts
-
-sample some of my most recent edits!
-
-![[recent.base]]
-
 ## about me
 
 I am a second-year Ph.D. Student in Philosophy at ==🔴Rutgers, New Brunswick.== Before studying philosophy I had many dead-end jobs. Some of them were really fun, most of them were not. Today, I am lucky enough to be paid to read and think about some cool problems in [[philosophy/philosophy of language/index]], [[philosophy/philosophy of ai/index.md]], and [[philosophy/metaphysics/index]].
@@ -41,6 +35,12 @@ I am a second-year Ph.D. Student in Philosophy at ==🔴Rutgers, New Brunswick.=
 > If you're looking for something less serious, check out my links and fun facts!
 
 Outside of philosophy, I love talking and thinking about movies, being with my cat [[solomon|Solomon]], and public outreach (I'm presently on hiatus from my local 'food not bombs' chapter). You can see some of my other interests [[misc/index|here]].
+
+## recent posts
+
+sample some of my most recent edits!
+
+![[recent.base]]
 
 ## about this site
 
