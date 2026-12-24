@@ -53,6 +53,11 @@ article img[alt~="left"] {
   }
 }
 
+// Hide the property count next to the "Properties" heading (Obsidian doesn't show one).
+.note-properties .note-properties-count {
+  display: none;
+}
+
 // Obsidian darkens the whole pill slightly on hover.
 .note-properties .multi-select-pill:has(a.tag-link):hover {
   filter: brightness(0.93);
