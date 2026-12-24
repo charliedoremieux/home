@@ -7,8 +7,10 @@ views:
     order:
       - file.name
       - tags
-      - file.ctime
+      - file.mtime
     sort:
+      - property: file.mtime
+        direction: DESC
       - property: date
         direction: DESC
     columnSize:
