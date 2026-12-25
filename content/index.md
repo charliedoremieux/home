@@ -2,7 +2,7 @@
 publish: true
 title: verschlimmbessern
 created: 2026-12-23T20:25:42.546Z
-modified: 2026-12-25T10:59:13.733Z
+modified: 2026-12-25T11:01:49.568Z
 ---
 
 # welcome!
@@ -42,9 +42,7 @@ Outside of philosophy, I love talking and thinking about movies, being with my c
 ## about this site
 
 > [!info] Navigation Info
-> You can check out those pages for some open threads I'm interested in, notes I've collected from selected readings. You can perform a sitewide search from any page by typing `Ctrl + K` on your keyboard.
-> 
-> If you're looking for something less serious, check out my links and fun facts!
+> You can check out pages above and the left margin for some topics I'm interested in. To perform a sitewide search type `Ctrl + K` on your keyboard from any page.
 
 I began exploring making my own website in response because of three things:
 
