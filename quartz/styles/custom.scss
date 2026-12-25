@@ -198,3 +198,83 @@ article audio {
 :root[saved-theme="dark"] article audio {
   color-scheme: dark;
 }
+
+
+// ---- Bases tables: quieter, closer to Obsidian/Logseqish ----
+// "Showing x of y entries" line.
+.bases-view-meta {
+  display: none;
+}
+
+.bases-table {
+  border: 0;
+  border-radius: 0;
+  table-layout: auto;
+
+  th,
+  td {
+    padding: 0.45rem 0.75rem;
+    border-inline: 0;
+    border-bottom: 1px solid var(--lightgray);
+    vertical-align: middle;
+  }
+  th:first-child,
+  td:first-child {
+    padding-inline-start: 0;
+  }
+
+  // Header: plain, muted, regular weight.
+  thead th {
+    font-weight: 400;
+    color: var(--gray);
+    font-size: 0.85rem;
+    border-bottom-color: var(--lightgray);
+  }
+
+  // Ignore the fixed widths the plugin writes inline (they overflow the page): titles take
+  // the free space; tags and the date shrink to fit and stay on one line.
+  th,
+  td {
+    width: auto !important;
+    min-width: 0 !important;
+  }
+  th:first-child,
+  td:first-child {
+    width: 100% !important;
+  }
+  td:last-child {
+    white-space: nowrap;
+    color: var(--gray);
+  }
+
+  // Plain links: no [[ ]] around page names.
+  td a.internal-link::before,
+  td a.internal-link::after {
+    content: none;
+  }
+
+  // Tags as pills, like Properties: no "#", no commas, one line.
+  td .bases-list {
+    flex-wrap: nowrap;
+    gap: 0.3rem;
+  }
+  td .bases-separator {
+    display: none;
+  }
+  td a.tag-link {
+    display: inline-block;
+    white-space: nowrap;
+    padding: 0.05em 0.65em;
+    border-radius: 1em;
+    background: var(--tag-pill-bg, #e6eefa);
+    color: var(--text-accent, #0b68cb);
+    text-decoration: none;
+    font-size: 0.85rem;
+    &::before {
+      content: none;
+    }
+    &:hover {
+      filter: brightness(0.93);
+    }
+  }
+}
