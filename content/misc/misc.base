@@ -1,3 +1,10 @@
+formulas:
+  modified: file.mtime.format("MMM D, YYYY")
+properties:
+  file.name:
+    displayName: title
+  formula.modified:
+    displayName: modified
 views:
   - type: table
     name: View
@@ -7,11 +14,13 @@ views:
     order:
       - file.name
       - tags
-      - file.mtime
+      - formula.modified
     sort:
       - property: file.mtime
         direction: DESC
       - property: date
         direction: DESC
     columnSize:
-      note.tags: 390
+      file.name: 360
+      note.tags: 260
+      formula.modified: 120

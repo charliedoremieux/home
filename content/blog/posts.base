@@ -1,4 +1,8 @@
+formulas:
+  modified: file.mtime.format("MMM D, YYYY")
 properties:
+  formula.modified:
+    displayName: modified
   file.name:
     displayName: post title
   file.ctime:
@@ -15,7 +19,7 @@ views:
     order:
       - file.name
       - file.tags
-      - file.mtime
+      - formula.modified
     sort:
       - property: file.ctime
         direction: DESC
