@@ -2,7 +2,7 @@
 publish: true
 title: verschlimmbessern.
 created: 2026-12-23T20:25:42.546Z
-modified: 2026-12-25T01:45:08.024Z
+modified: 2026-12-25T01:48:09.659Z
 ---
 
 # welcome!
@@ -38,7 +38,9 @@ Outside of philosophy, I love talking and thinking about movies, being with my c
 
 ## recent posts
 
-sample some of my most recent edits!
+> [!danger] What's new?
+> Check out some of my most recent edits below!
+> 
 
 ![[recent.base]]
 
