@@ -2,7 +2,7 @@
 publish: true
 title: verschlimmbessern.
 created: 2026-12-23T20:25:42.546Z
-modified: 2026-12-25T00:48:25.363Z
+modified: 2026-12-25T01:45:08.024Z
 ---
 
 # welcome!
@@ -44,7 +44,7 @@ sample some of my most recent edits!
 
 ## about this site
 
-I began exploring my own website in response to two things:
+I began exploring making my own website in response to two things:
 
 1. My missing an era of flash websites and blogs I got to visit as a kid, before everything became reddit and facebook.
 2. Difficult feelings I had (and continue to have) with substack's [moderation policy](https://web.archive.org/web/20260212075612/https://www.theatlantic.com/ideas/archive/2023/11/substack-extremism-nazi-white-supremacy-newsletters/676156/).
@@ -54,7 +54,7 @@ As it stands, I haven't made much progress unlinking myself from the internet mo
 
 The nice thing is that even by typing this text out that will be read by nobody, I already feel like I'm making progress on my third goal. As I continue working through my feelings, I hope to share some of my experiences with and progress overcoming writing/academic anxiety. We'll see how that goes.
 
-> [!question] site info
+> [!question] Site Info
 > This website has widgets on both margins. If you can't see them, try zooming out!
 > 
 > I made this website using [Quartz](https://quartz.jzhao.xyz/) and applying Alex Kautz's Logseq-ish [theme](https://github.com/AlexKautz/obsidian-logseqish-theme). You can follow the first link to find out how to edit your own website directly from [Obsidian](https://obsidian.md/), which is what I do.
