@@ -2,7 +2,7 @@
 publish: true
 title: verschlimmbessern.
 created: 2026-12-23T20:25:42.546Z
-modified: 2026-12-25T01:50:14.090Z
+modified: 2026-12-25T02:10:11.303Z
 ---
 
 # welcome!
@@ -29,14 +29,9 @@ I think it's a great word, though maybe hard to pronounce for most of us. If any
 
 I am a second-year Ph.D. Student in Philosophy at ==🔴Rutgers, New Brunswick.== Before studying philosophy I had many dead-end jobs. Some of them were really fun, most of them were not. Today, I am lucky enough to be paid to read and think about some cool problems in ==philosophy of language and metaphysics==.
 
-> [!info] Navigation Info
-> You can check out those pages for some open threads I'm interested in, notes I've collected from selected readings. You can perform a sitewide search from any page by typing `Ctrl + K` on your keyboard.
-> 
-> If you're looking for something less serious, check out my links and fun facts!
-
 Outside of philosophy, I love talking and thinking about movies, being with my cat [[solomon|Solomon]], and public outreach (I'm presently on hiatus from my local 'food not bombs' chapter). You can see some of my other interests [[misc/index|here]].
 
-## recent posts
+- ## recent posts
 
 > [!danger] What's new?
 > Check out some of my most recent edits below!
@@ -45,6 +40,11 @@ Outside of philosophy, I love talking and thinking about movies, being with my c
 ![[recent.base]]
 
 ## about this site
+
+> [!info] Navigation Info
+> You can check out those pages for some open threads I'm interested in, notes I've collected from selected readings. You can perform a sitewide search from any page by typing `Ctrl + K` on your keyboard.
+> 
+> If you're looking for something less serious, check out my links and fun facts!
 
 I began exploring making my own website in response because of three things:
 
