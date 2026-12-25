@@ -2,7 +2,7 @@
 publish: true
 title: verschlimmbessern.
 created: 2026-12-23T20:25:42.546Z
-modified: 2026-12-24T00:31:33.637Z
+modified: 2026-12-25T00:48:25.363Z
 ---
 
 # welcome!
@@ -27,7 +27,7 @@ I think it's a great word, though maybe hard to pronounce for most of us. If any
 
 ## about me
 
-I am a second-year Ph.D. Student in Philosophy at ==🔴Rutgers, New Brunswick.== Before studying philosophy I had many dead-end jobs. Some of them were really fun, most of them were not. Today, I am lucky enough to be paid to read and think about some cool problems in [[philosophy/philosophy of language/index]], [[philosophy/philosophy of ai/index.md]], and [[philosophy/metaphysics/index]].
+I am a second-year Ph.D. Student in Philosophy at ==🔴Rutgers, New Brunswick.== Before studying philosophy I had many dead-end jobs. Some of them were really fun, most of them were not. Today, I am lucky enough to be paid to read and think about some cool problems in ==philosophy of language and metaphysics==.
 
 > [!info] Navigation Info
 > You can check out those pages for some open threads I'm interested in, notes I've collected from selected readings. You can perform a sitewide search from any page by typing `Ctrl + K` on your keyboard.
