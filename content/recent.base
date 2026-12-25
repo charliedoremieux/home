@@ -24,6 +24,6 @@ views:
         direction: ASC
     limit: 3
     columnSize:
-      file.name: 360
+      file.name: 227
       note.tags: 260
       formula.modified: 120
