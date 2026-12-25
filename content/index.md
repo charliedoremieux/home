@@ -1,8 +1,8 @@
 ---
 publish: true
-title: verschlimmbessern.
+title: verschlimmbessern
 created: 2026-12-23T20:25:42.546Z
-modified: 2026-12-25T02:10:11.303Z
+modified: 2026-12-25T02:10:54.039Z
 ---
 
 # welcome!
