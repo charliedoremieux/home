@@ -2,7 +2,7 @@
 publish: true
 description: pictures of and news about my cat
 created: 2026-12-23T10:10:23.661Z
-modified: 2026-12-25T00:34:44.036Z
+modified: 2026-12-25T00:44:03.825Z
 tags:
   - solomon
   - misc
@@ -47,10 +47,3 @@ gap: 8
 ![[holding-solo 1.jpg]]
 ![[pensive-solo 1.jpeg]]
 ```
-
---
-![[_system/assets/cozy-solo 2.jpg|49]]
-
-![[_system/assets/holding-solo 1.jpg|50]]
-
-![[_system/assets/pensive-solo 1.jpeg|57]]
