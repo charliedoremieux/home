@@ -25,5 +25,5 @@ views:
     limit: 3
     columnSize:
       file.name: 227
-      note.tags: 260
+      note.tags: 395
       formula.modified: 120
