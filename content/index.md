@@ -2,7 +2,7 @@
 publish: true
 title: verschlimmbessern.
 created: 2026-12-23T20:25:42.546Z
-modified: 2026-12-25T01:48:09.659Z
+modified: 2026-12-25T01:50:14.090Z
 ---
 
 # welcome!
@@ -46,7 +46,7 @@ Outside of philosophy, I love talking and thinking about movies, being with my c
 
 ## about this site
 
-I began exploring making my own website in response to two things:
+I began exploring making my own website in response because of three things:
 
 1. My missing an era of flash websites and blogs I got to visit as a kid, before everything became reddit and facebook.
 2. Difficult feelings I had (and continue to have) with substack's [moderation policy](https://web.archive.org/web/20260212075612/https://www.theatlantic.com/ideas/archive/2023/11/substack-extremism-nazi-white-supremacy-newsletters/676156/).
