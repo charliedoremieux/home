@@ -2,13 +2,12 @@
 publish: true
 description: pictures of and news about my cat
 created: 2026-12-23T10:10:23.661Z
-modified: 2026-12-25T00:29:02.214Z
+modified: 2026-12-25T00:32:22.470Z
 tags:
   - solomon
   - misc
   - photos
 ---
-
 
 # felidae central
 
@@ -48,3 +47,10 @@ gap: 8
 ![[holding-solo.jpg|holding him (he loves it)]]
 ![[pensive-solo.jpeg|pensive sol]]
 ```
+
+--
+![[_system/assets/cozy-solo 2.jpg|49]]
+
+![[_system/assets/holding-solo 1.jpg|50]]
+
+![[_system/assets/pensive-solo 1.jpeg|57]]
